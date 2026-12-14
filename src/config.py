@@ -1,0 +1,38 @@
+from pathlib import Path
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = ROOT_DIR / "data"
+MODELS_DIR = ROOT_DIR / "models"
+
+DATASET_PATH = DATA_DIR / "landmarks.csv"
+ML_MODEL_PATH = MODELS_DIR / "sign_classifier.joblib"
+HAND_LANDMARKER_MODEL_PATH = MODELS_DIR / "hand_landmarker.task"
+HAND_LANDMARKER_URL = (
+    "https://storage.googleapis.com/mediapipe-models/"
+    "hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task"
+)
+
+CAMERA_INDEX = 0
+FRAME_WIDTH = 1280
+FRAME_HEIGHT = 720
+
+MAX_NUM_HANDS = 2
+MIN_DETECTION_CONFIDENCE = 0.65
+MIN_TRACKING_CONFIDENCE = 0.6
+
+SMOOTHING_WINDOW = 10
+MIN_STABLE_RATIO = 0.6
+MIN_CONFIDENCE = 0.55
+HOLD_TO_COMMIT_SECONDS = 1.2
+COMMIT_COOLDOWN_SECONDS = 0.8
+
+COLOR_BG = (18, 22, 28)
+COLOR_PANEL = (28, 34, 42)
+COLOR_ACCENT = (86, 204, 157)
+COLOR_ACCENT_ALT = (255, 193, 7)
+COLOR_WARN = (82, 82, 245)
+COLOR_TEXT = (242, 245, 248)
+COLOR_MUTED = (160, 172, 185)
+COLOR_BBOX = (86, 204, 157)
+COLOR_LANDMARK = (255, 255, 255)
+COLOR_CONNECTION = (86, 204, 157)

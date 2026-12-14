@@ -1,0 +1,23 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Local IDE settings
+.vscode/
+.idea/
+
+# Runtime data and model artifacts
+data/*.csv
+models/*.task
+models/*.joblib
+!data/.gitkeep
+!models/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
